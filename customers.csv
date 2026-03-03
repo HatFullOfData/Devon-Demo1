@@ -1,0 +1,21 @@
+CustomerID,CustomerName,ContactName,Phone,Email,Address,CustomerType,CreditLimit,AccountOpenedDate,Region
+C001,Active Sports Store,James Wilson,07891-234567,james.wilson@activesports.co.uk,"12 High Street, Manchester, Greater Manchester, M1 2AB",Shop,"£3,000",2023-06-15 09:30:00,North West
+C002,Peak Performance Sports,Sarah   Johnson,07700123456,sarah.j@peakperformance.co.uk,"45 Market Square, Birmingham, West Midlands, B2 4CD",Shop,"£5,000",2022-11-20 14:15:00,Midlands
+C003, The Sports Locker,David Brown,07912-345678,d.brown@sportslocker.co.uk,"8 Retail Park, Leeds, West Yorkshire, LS1 3EF",Shop,"£4,500",2021-03-08 11:00:00,Yorkshire
+C004,Champion Sports,Emma Davis,07823456789,emma@championsports.co.uk,"77 Commercial Road, Bristol, Avon, BS1 5GH",Shop,"£2,500",2023-09-01 08:45:00,South West
+C005,ProKit Sports,Michael Taylor ,07734-567890,m.taylor@prokit.co.uk,"32 Station Road, Edinburgh, Midlothian, EH1 7IJ",Shop,"£6,000",2020-07-22 16:30:00,Scotland
+C006,Sportzone Retail,Rachel Green,07645678901,r.green@sportzone.co.uk,"19 Park Lane, Cardiff, South Glamorgan, CF1 9KL",Shop,"£3,500",2024-01-10 10:00:00,Wales
+C007,Iron Fitness Gym,Chris Evans,07556-789012,c.evans@ironfit.co.uk,"5 Gym Quarter, London, Greater London, E1 1MN",Gym,"£8,000",2019-04-30 09:00:00,London
+C008,PureGym Manchester,Lucy  White,07467890123,lucy.w@puregym.co.uk,"Unit 3 Trafford Centre, Manchester, Greater Manchester, M17 8OP",Gym,"£10,000",2018-12-01 17:00:00,North West
+C009,Flex Fitness Studio,Tom Harris,07378-901234,t.harris@flexfit.co.uk,"14 Fitness Lane, Birmingham, West Midlands, B1 2QR",Gym,"£7,000",2021-08-14 12:30:00,Midlands
+C010,Elite Gym & Wellness,Sophie Martin,07289012345,s.martin@elitegym.co.uk,"22 Wellness Way, Leeds, West Yorkshire, LS2 4ST",Gym,"£9,000",2022-05-19 08:00:00,Yorkshire
+C011,CrossFit Bristol,Oliver Clark,07190-123456,o.clark@crossfit-bristol.co.uk,"3 Harbour Side, Bristol, Avon, BS2 0UV",Gym,"£5,500",2023-02-28 15:45:00,South West
+C012,Highland Strength,Isla Campbell,07701234567,i.campbell@highlandstrength.co.uk,"67 Castle Street, Edinburgh, Midlothian, EH2 2WX",Gym,"£6,500",2020-10-05 11:15:00,Scotland
+C013,Cardiff Fitness Hub,Rhys Owen,07812-345678,r.owen@cardifffit.co.uk,"88 City Road, Cardiff, South Glamorgan, CF2 1YZ",Gym,"£4,000",2024-03-15 09:30:00,Wales
+C014,St Mary's Primary School,Fiona Hughes,07923456789,f.hughes@stmarys.sch.uk,"1 School Lane, Manchester, Greater Manchester, M3 6AB",School,"£1,500",2022-09-01 08:30:00,North West
+C015, Oakwood Secondary School,Daniel King,07834-567890,d.king@oakwood.sch.uk,"Oakwood Road, Birmingham, West Midlands, B3 7CD",School,"£2,000",2021-09-01 08:00:00,Midlands
+C016,Greenfield Academy,Hannah Lewis,07745678901,h.lewis@greenfield.ac.uk,"Green Lane, Leeds, West Yorkshire, LS3 8EF",School,"£2,500",2023-09-05 09:00:00,Yorkshire
+C017,Clifton High School,George Walker,07656-789012,g.walker@cliftonhigh.sch.uk,"15 Clifton Road, Bristol, Avon, BS3 4GH",School,"£1,800",2020-09-01 08:15:00,South West
+C018,Holyrood Secondary,Morag Fraser,07567890123,m.fraser@holyrood.sch.uk,"Holyrood Park, Edinburgh, Midlothian, EH3 9IJ",School,"£2,200",2019-09-02 08:00:00,Scotland
+C019,Roath Park Primary,Cerys Williams ,07478-901234,c.williams@roathpark.sch.uk,"Park Road, Cardiff, South Glamorgan, CF3 2KL",School,"£1,200",2023-01-09 10:30:00,Wales
+C020,Riverside Sports College,Ben Thompson,07389012345,b.thompson@riversidesc.ac.uk,"1 Riverside Drive, London, Greater London, SE1 5MN",School,"£3,000",2021-06-30 14:00:00,London
