@@ -1,0 +1,31 @@
+ProductID,ProductName,Category|SubCategory,Brand,Price,StockQty,Weight_Unit,Description
+P001,Football - Size 5,Team Sports|Football,Mitre,£24.99,85,410g,"Official match ball, size 5"
+P002,Basketball - Size 7,Team Sports|Basketball,Spalding,£39.99,60,623g,Rubber outdoor basketball
+P003,Rugby Ball - Size 5,Team Sports|Rugby,Gilbert,£29.99,45,460g,Training rugby ball
+P004,Volleyball,Team Sports|Volleyball,Molten,£34.99,35,270g,Indoor/outdoor volleyball
+P005,Tennis Ball (3-pack),Racket Sports|Tennis,Wilson,£5.99,200,198g,Pressurised match balls
+P006,Tennis Racket,Racket Sports|Tennis,Wilson,£79.99,40,285g,"Aluminium frame, beginner-friendly"
+P007,Badminton Racket,Racket Sports|Badminton,Yonex,£49.99,55,85g,Lightweight carbon fibre
+P008,Table Tennis Bat,Racket Sports|Table Tennis,Butterfly,£19.99,90,174g,Sponge rubber face
+P009,Squash Racket,Racket Sports|Squash,Dunlop,£59.99,25,140g,Mid-weight squash racket
+P010,Running Shoes - Unisex,Footwear|Running,Nike,£89.99,120,640g," Cushioned sole, unisex sizing"
+P011,Football Boots,Footwear|Football,Adidas,£64.99,75,480g,Firm ground studs
+P012,Gym Trainers,Footwear|Gym,New Balance,£74.99,95,580g,Cross-training shoe
+P013,Cycling Shoes,Footwear|Cycling,Shimano,£99.99,20,540g,SPD compatible cleat
+P014,Sports T-Shirt (Pack of 5),Clothing|Training,Umbro,£39.99,150,800g,"Breathable polyester, 5 colours"
+P015,Football Shorts,Clothing|Football,Adidas,£19.99,200,220g,Elasticated waist
+P016,Gym Leggings,Clothing|Gym,Under Armour,£34.99,110,320g,Moisture-wicking fabric
+P017,Sports Socks (6-pair),Clothing|Training,Nike,£14.99,300,250g,Cushioned trainer socks
+P018,Tracksuit Set,Clothing|Training,Puma,£59.99,60,1.2kg,"Jacket and trousers, polyester"
+P019,Yoga Mat,Gym Equipment|Yoga,Lonsdale,£24.99,180,1.5kg,"Non-slip, 6mm thick"
+P020,Resistance Bands (Set of 5),Gym Equipment|Strength,Mirafit,£18.99,250,400g,5 resistance levels
+P021,Skipping Rope,Gym Equipment|Cardio,Everlast,£9.99,400,320g, Adjustable steel cable
+P022,Dumbbell Set 10kg Pair,Gym Equipment|Strength,Mirafit,£49.99,30,20.0kg,Vinyl coated cast iron
+P023,Pull-Up Bar,Gym Equipment|Strength,ProFit,£29.99,45,1.8kg,Door frame mounted
+P024,Exercise Bike,Gym Equipment|Cardio,JLL,£299.99,8,22.5kg,"Magnetic resistance, LCD display"
+P025,Cycling Helmet,Outdoor|Cycling,Giro,£49.99,35,380g,CE EN 1078 certified
+P026,Water Bottle 750ml,Outdoor|Hydration,Camelbak,£19.99,500,200g,"BPA-free, leak-proof lid"
+P027,Backpack 20L,Outdoor|Bags,Karrimor,£39.99,70,850g,"Padded straps, rain cover"
+P028,Swimming Goggles,Water Sports|Swimming,Speedo,£14.99,120,80g, Anti-fog UV lenses
+P029,Swim Cap,Water Sports|Swimming,Speedo,£7.99,180,60g,"Silicone, one size fits most"
+P030,Stopwatch,Athletics|Timing,Nike,£24.99,65,90g,"100-lap memory, water resistant"
